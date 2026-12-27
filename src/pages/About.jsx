@@ -111,7 +111,7 @@ export const About = () => {
         <h2>About Me</h2>
         <div className="about-bio">
           <p>
-            I am an Associate Software Engineer at Instinct Innovations with nearly 2 years of experience specializing in building responsive, high-performance web applications using React.js, TypeScript, and modern JavaScript.
+            I am an Associate Software Engineer at Instinct Innovations with 2+ years of experience specializing in building responsive, high-performance web applications using ReactJS, TypeScript, and modern JavaScript.
           </p>
           <p>
             Throughout my journey—from graduating with a Computer Engineering degree to developing features for workflow automation platform TinyCommand.com and optimizing enterprise database systems with SQL Server—I've focused on turning complex workflows into seamless, intuitive digital experiences. I thrive on clean component architecture, snappy UI performance, and collaborative agile environments.
